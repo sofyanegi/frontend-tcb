@@ -1,9 +1,14 @@
 <template>
   <div class="flex items-center justify-center h-screen bg-gray-50">
     <div>
-      <h1 class="mb-6 text-4xl">Flowbite + Nuxt.js + Tailwind CSS Starter</h1>
-      <Modal />
-      <NuxtLink to="/products" class="text-blue-600 hover:underline">Go to Products Page</NuxtLink>
+      <NuxtLink href="/login">
+        <button
+          type="button"
+          class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800"
+        >
+          Login
+        </button>
+      </NuxtLink>
     </div>
   </div>
 </template>
